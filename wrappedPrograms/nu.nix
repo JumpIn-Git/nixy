@@ -5,7 +5,7 @@
     ...
   } @ top: {
     imports = [wlib.wrapperModules.nushell];
-    config.runtimePkgs = with pkgs; [carapace microfetch];
+    config.runtimePkgs = with pkgs; [carapace];
     config."config.nu".content = ''
       source ${pkgs.nix-your-shell.generate-config "nu"}
 

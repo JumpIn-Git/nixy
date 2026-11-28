@@ -25,7 +25,11 @@
     services.ratbagd.enable = true;
     environment.systemPackages = with pkgs; [
       piper
-      prismlauncher
+      (prismlauncher.override {
+        jdks = [
+          pkgs.temurin-jre-bin-21
+        ];
+      })
       samrewritten
     ];
   };

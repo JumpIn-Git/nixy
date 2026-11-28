@@ -21,16 +21,12 @@
       discord
       qbittorrent
       inputs'.helium.packages.default
-      proton-pass
-      obs-cli
     ];
     programs.localsend.enable = true;
     programs.kclock.enable = true;
     programs.obs-studio = {
       enable = true;
-      plugins = with pkgs.obs-studio-plugins; [
-        obs-pipewire-audio-capture
-      ];
+      plugins = [pkgs.obs-studio-plugins.obs-pipewire-audio-capture];
     };
 
     xdg.mime.defaultApplications = {

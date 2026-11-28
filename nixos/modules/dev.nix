@@ -25,6 +25,7 @@
       love
       go
       gcc
+      pkg-config
       gopls
       basedpyright
       ruff
@@ -35,6 +36,7 @@
     environment.variables = {
       EDITOR = "zeditor --wait";
       VISUAL = "zeditor --wait";
+      GOPATH = "$HOME/.local/share/go";
     };
     xdg.mime.defaultApplications."text/plain" = "dev.zed.Zed.desktop";
   };

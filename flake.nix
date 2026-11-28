@@ -15,6 +15,7 @@
     };
     noctalia.url = "github:nixos/nixpkgs/8edc0c72e3a38faf5434e40d1f19431125fe4b30";
     nixpkgs-stremio.url = "github:nixos/nixpkgs/66d9241e3dc2296726dc522e62dbfe89c7b449f3"; # legacy stremio in cachix, use at your own risk
+    nixos-core.url = "github:manic-systems/nixos-core";
 
     nixos-hardware = {
       url = "github:nixos/nixos-hardware";
