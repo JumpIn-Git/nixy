@@ -21,6 +21,7 @@
       discord
       qbittorrent
       inputs'.helium.packages.default
+      inputs'.sonora.packages.default
     ];
     programs.localsend.enable = true;
     programs.kclock.enable = true;
@@ -32,8 +33,8 @@
     xdg.mime.defaultApplications = {
       "text/html" = "helium.desktop";
       "video/*" = "mpv.desktop";
-      "application/x-bittorrent" = ["org.qbittorrent.qBittorrent.desktop"];
-      "x-scheme-handler/magnet" = ["org.qbittorrent.qBittorrent.desktop"];
+      "application/x-bittorrent" = "org.qbittorrent.qBittorrent.desktop";
+      "x-scheme-handler/magnet" = "org.qbittorrent.qBittorrent.desktop";
     };
   };
 }

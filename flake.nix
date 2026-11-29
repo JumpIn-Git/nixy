@@ -1,9 +1,10 @@
 {
   nixConfig = {
-    extra-substituters = ["https://noctalia.cachix.org" "https://jump1n.cachix.org"];
+    extra-substituters = ["https://noctalia.cachix.org" "https://jump1n.cachix.org" "https://sonora.cachix.org"];
     extra-trusted-public-keys = [
       "noctalia.cachix.org-1:pCOR47nnMEo5thcxNDtzWpOxNFQsBRglJzxWPp3dkU4="
       "jump1n.cachix.org-1:duG5cdEwJOCp/NJJ18hSOk+0NPWEDcjeGA1/fv7WlLA="
+      "sonora.cachix.org-1:qbPeDsvZPbwUWHpQS5Oe0bjz5oHAVscHem+MCzwrc9Q="
     ];
     extra-experimental-features = ["nix-command" "flakes" "pipe-operators"];
   };
@@ -35,6 +36,7 @@
       inputs.nixpkgs.follows = "nixpkgs";
     };
 
+    sonora.url = "github:sonorahq/sonora/stable";
     rikka.url = "github:project-rikka/packages";
     helium = {
       url = "github:greyxp1/helium-flake";

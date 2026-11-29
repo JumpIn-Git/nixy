@@ -1,21 +1,28 @@
 {
   flake.nixosModules.user = {
-    inputs,
+    self',
     config,
+    lib,
     ...
   }: {
-    imports = [inputs.self.wrappers.nu.install];
-    wrappers.nu = {
+    programs.nushell = {
       enable = true;
-      "config.nu".content = ''
-        $env.FLAKE = '/home/cinnamon/nix'
-        $env.NH_FLAKE = $env.FLAKE
-      '';
+      package = self'.packages.nu.wrap {
+        "config.nu".content = ''
+          $env.FLAKE = '/home/cinnamon/nix'
+          $env.NH_FLAKE = $env.FLAKE
+        '';
+      };
     };
+
+    environment.shells = [
+      "/run/current-system/sw/bin/nu"
+      (lib.getExe config.programs.nushell.package)
+    ];
     users.users.cinnamon = {
       isNormalUser = true;
       extraGroups = ["wheel" "networkmanager" "input" "ydotool" "gamemode"];
-      shell = config.wrappers.nu.wrapper;
+      shell = config.programs.nushell.package;
     };
   };
 }

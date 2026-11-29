@@ -1,6 +1,6 @@
 {
   "colorHistory": [],
-  "paletteColors": [],
+  "paletteColors": "",
   "installedLangs": [
     "eng"
   ],
@@ -12,5 +12,16 @@
   "detectedRecorder": "",
   "recordSkipConfirmation": false,
   "recordCopyToClipboard": false,
-  "gifMaxSeconds": 30
+  "gifMaxSeconds": 30,
+  "resultHex": "",
+  "resultRgb": "",
+  "resultHsv": "",
+  "resultHsl": "",
+  "colorCapturePath": "",
+  "colorCacheBust": 0,
+  "ocrResult": "",
+  "ocrCapturePath": "",
+  "qrResult": "",
+  "qrCapturePath": "",
+  "translateResult": ""
 }
