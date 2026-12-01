@@ -31,6 +31,13 @@
       nh = {
         enable = true;
         clean.enable = true;
+        package = pkgs.symlinkJoin {
+          name = "nh-no-nu-completion";
+          paths = [pkgs.nh];
+          postBuild = ''
+            rm -f $out/share/nushell/vendor/autoload/nh.nu
+          '';
+        };
       };
     };
 
