@@ -34,6 +34,7 @@
         package = pkgs.symlinkJoin {
           name = "nh-no-nu-completion";
           paths = [pkgs.nh];
+          meta = pkgs.nh.meta;
           postBuild = ''
             rm -f $out/share/nushell/vendor/autoload/nh.nu
           '';

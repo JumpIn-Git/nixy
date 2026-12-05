@@ -5,10 +5,10 @@
     self',
     ...
   }: {
-    services.flatpak.enable = true;
     environment.systemPackages = with pkgs; [
       libnotify
       ffmpeg
+      yt-dlp
 
       self'.packages.mpv
       self'.packages.stremio-legacy
@@ -24,7 +24,6 @@
       inputs'.sonora.packages.default
     ];
     programs.localsend.enable = true;
-    programs.kclock.enable = true;
     programs.obs-studio = {
       enable = true;
       plugins = [pkgs.obs-studio-plugins.obs-pipewire-audio-capture];

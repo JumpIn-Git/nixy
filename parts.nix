@@ -7,5 +7,5 @@
     _module.args.pkgs = inputs.nixpkgs-unfree.legacyPackages.${system};
   };
 
-  systems = ["x86_64-linux"]; # TODO
+  systems = ["x86_64-linux"];
 }

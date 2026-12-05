@@ -11,10 +11,8 @@
         inputs.nixos-hardware.nixosModules.lenovo-thinkpad-t14-amd-gen1
         inputs.self.wrappers.niri.install
         inputs.rikka.nixosModules.default
-        inputs.nixos-core.nixosModules.default
         ../_hw.nix
       ];
-      # system.nixos-core.enable = true;
       rikka = {
         enable = true;
         configuration = {
@@ -26,6 +24,7 @@
           sdk.enable = true;
           cut.enable = true;
         };
+        terminal.prompt.enable = false;
       };
       services.power-profiles-daemon.enable = false;
       services.geoclue2.enable = false;
@@ -70,15 +69,18 @@
         pipewire = {
           enable = true;
           pulse.enable = true;
+          wireplumber.extraConfig."51-disable-bt-sink"."monitor.bluez.properties"."bluez5.roles" = [
+            "a2dp_source"
+            "bap_source"
+            "hsp_ag"
+            "hfp_ag"
+          ];
         };
       };
       hardware.bluetooth = {
         enable = true;
         powerOnBoot = true;
-        settings.General = {
-          Experimental = true;
-          Disable = "Sink";
-        };
+        settings.General.Experimental = true;
       };
       environment.systemPackages = with pkgs; [
         blueman
