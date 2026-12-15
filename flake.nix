@@ -36,6 +36,7 @@
       inputs.nixpkgs.follows = "nixpkgs";
     };
 
+    obs-tt.url = "github:jumpin-git/obs-multi-rtmp";
     sonora.url = "github:sonorahq/sonora/stable";
     rikka.url = "github:project-rikka/rikka";
     helium = {

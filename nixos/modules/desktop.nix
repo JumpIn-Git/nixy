@@ -24,9 +24,21 @@
       inputs'.sonora.packages.default
     ];
     programs.localsend.enable = true;
+    programs.localsend.package = with pkgs; (symlinkJoin {
+      name = "localsend";
+      paths = [localsend];
+      nativeBuildInputs = [makeWrapper];
+      postBuild = ''
+        wrapProgram $out/bin/localsend_app \
+        --prefix LD_LIBRARY_PATH : "${lib.makeLibraryPath [zlib]}"
+      '';
+    });
     programs.obs-studio = {
       enable = true;
-      plugins = [pkgs.obs-studio-plugins.obs-pipewire-audio-capture];
+      plugins = [
+        pkgs.obs-studio-plugins.obs-pipewire-audio-capture
+        inputs'.obs-tt.packages.default
+      ];
     };
 
     xdg.mime.defaultApplications = {

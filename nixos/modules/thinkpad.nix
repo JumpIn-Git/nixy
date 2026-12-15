@@ -13,21 +13,6 @@
         inputs.rikka.nixosModules.default
         ../_hw.nix
       ];
-      rikka = {
-        enable = true;
-        configuration = {
-          flake = "/home/cinnamon/nix";
-          modules = "/home/cinnamon/nix/nixos/rikka";
-        };
-        apps = {
-          task-manager.enable = true;
-          sdk.enable = true;
-          cut.enable = true;
-        };
-        terminal.prompt.enable = false;
-      };
-      services.power-profiles-daemon.enable = false;
-      services.geoclue2.enable = false;
       hardware.graphics.extraPackages = with pkgs; [
         mesa
         libva

@@ -22,7 +22,7 @@
 
     config.extraSettings = [
       {include = [{optional = true;} "~/.config/niri/noctalia.kdl"];}
-      {include = [{optional = true;} "~/.config/niri/monitor.kdl"];}
+      {include = [{optional = true;} "~/.config/niri/monitors.kdl"];}
     ];
     config.settings = let
       noctaliaExe = lib.getExe config.noctalia;
