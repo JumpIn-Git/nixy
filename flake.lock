@@ -132,15 +132,18 @@
     },
     "nixpkgs": {
       "locked": {
-        "lastModified": 1797189117,
-        "narHash": "sha256-zsKOzohNknKI3FfrbWAdSFvq2di/VyGUHtca4IMzQO8=",
-        "rev": "39b5f66b5e5b20ccd09f8bb68dfb44126068fe94",
-        "type": "tarball",
-        "url": "https://releases.nixos.org/nixos/unstable/nixos-27.05pre1142255.39b5f66b5e5b/nixexprs.tar.zst"
+        "lastModified": 1797187752,
+        "narHash": "sha256-fPPF2RBYdfvl+wKzm5ZoadJ78xLIsL2R71tBtI5nWLI=",
+        "owner": "nixos",
+        "repo": "nixpkgs",
+        "rev": "5ef3d735f48730c7996f288c2e98f560e61aaf2e",
+        "type": "github"
       },
       "original": {
-        "type": "tarball",
-        "url": "https://channels.nixos.org/nixos-unstable/nixexprs.tar.zst"
+        "owner": "nixos",
+        "ref": "5ef3d73",
+        "repo": "nixpkgs",
+        "type": "github"
       }
     },
     "nixpkgs-gecko": {
@@ -155,22 +158,6 @@
       "original": {
         "owner": "NixOS",
         "ref": "nixos-unstable",
-        "repo": "nixpkgs",
-        "type": "github"
-      }
-    },
-    "nixpkgs-ly": {
-      "locked": {
-        "lastModified": 1797187752,
-        "narHash": "sha256-fPPF2RBYdfvl+wKzm5ZoadJ78xLIsL2R71tBtI5nWLI=",
-        "owner": "nixos",
-        "repo": "nixpkgs",
-        "rev": "5ef3d735f48730c7996f288c2e98f560e61aaf2e",
-        "type": "github"
-      },
-      "original": {
-        "owner": "nixos",
-        "ref": "5ef3d73",
         "repo": "nixpkgs",
         "type": "github"
       }
@@ -322,11 +309,11 @@
         "rust-overlay": "rust-overlay"
       },
       "locked": {
-        "lastModified": 1797346226,
-        "narHash": "sha256-QScBRuNDp6WtsVcsDTKcYyCTireAM+6my2CTKN01T4I=",
+        "lastModified": 1797352514,
+        "narHash": "sha256-uTt6QagC3fuiGY90sIxbt1oI6TF4MrkumqI5XxjnlBo=",
         "owner": "project-rikka",
         "repo": "rikka",
-        "rev": "37f2f7281c2c8743031f77d8e2b1e5b2f21c7b3a",
+        "rev": "db4c4ffb3c43e99f0a538519746d8537b9e19dd2",
         "type": "github"
       },
       "original": {
@@ -344,7 +331,6 @@
         "n-i-d": "n-i-d",
         "nixos-hardware": "nixos-hardware",
         "nixpkgs": "nixpkgs",
-        "nixpkgs-ly": "nixpkgs-ly",
         "nixpkgs-stremio": "nixpkgs-stremio",
         "nixpkgs-unfree": "nixpkgs-unfree",
         "noctalia": "noctalia",
