@@ -159,6 +159,22 @@
         "type": "github"
       }
     },
+    "nixpkgs-ly": {
+      "locked": {
+        "lastModified": 1797187752,
+        "narHash": "sha256-fPPF2RBYdfvl+wKzm5ZoadJ78xLIsL2R71tBtI5nWLI=",
+        "owner": "nixos",
+        "repo": "nixpkgs",
+        "rev": "5ef3d735f48730c7996f288c2e98f560e61aaf2e",
+        "type": "github"
+      },
+      "original": {
+        "owner": "nixos",
+        "ref": "5ef3d73",
+        "repo": "nixpkgs",
+        "type": "github"
+      }
+    },
     "nixpkgs-stremio": {
       "locked": {
         "lastModified": 1772674223,
@@ -206,22 +222,22 @@
       },
       "original": {
         "owner": "NixOS",
+        "ref": "nixos-unstable",
         "repo": "nixpkgs",
-        "rev": "a349d4b3ce421fa2a68b233bf13609665ebf0884",
         "type": "github"
       }
     },
     "nixpkgs_3": {
       "locked": {
-        "lastModified": 1796840808,
-        "narHash": "sha256-CiN1yJeCXmymj87irCF6TEvUCqZU7dRwN0C91bQ5t/Y=",
-        "owner": "NixOS",
+        "lastModified": 1796087880,
+        "narHash": "sha256-P2MPChVGraSc3Lt8RCUpTwu07reSinLxqmVV/rzq2io=",
+        "owner": "nixos",
         "repo": "nixpkgs",
-        "rev": "a349d4b3ce421fa2a68b233bf13609665ebf0884",
+        "rev": "c555305170f8bdcc9d420912c04cdf3d6d61d08c",
         "type": "github"
       },
       "original": {
-        "owner": "NixOS",
+        "owner": "nixos",
         "ref": "nixos-unstable",
         "repo": "nixpkgs",
         "type": "github"
@@ -261,7 +277,9 @@
     },
     "obs-tt": {
       "inputs": {
-        "nixpkgs": "nixpkgs_2"
+        "nixpkgs": [
+          "nixpkgs"
+        ]
       },
       "locked": {
         "lastModified": 1797277060,
@@ -299,16 +317,16 @@
     },
     "rikka": {
       "inputs": {
-        "nixpkgs": "nixpkgs_3",
+        "nixpkgs": "nixpkgs_2",
         "nixpkgs-gecko": "nixpkgs-gecko",
         "rust-overlay": "rust-overlay"
       },
       "locked": {
-        "lastModified": 1797337528,
-        "narHash": "sha256-fbugt9NaLjR92jkQ/useoJaPG/cnfBp8pCtqheXCXMI=",
+        "lastModified": 1797346226,
+        "narHash": "sha256-QScBRuNDp6WtsVcsDTKcYyCTireAM+6my2CTKN01T4I=",
         "owner": "project-rikka",
         "repo": "rikka",
-        "rev": "0f0a34395834d269c0f83034399ee678c91002a7",
+        "rev": "37f2f7281c2c8743031f77d8e2b1e5b2f21c7b3a",
         "type": "github"
       },
       "original": {
@@ -326,12 +344,14 @@
         "n-i-d": "n-i-d",
         "nixos-hardware": "nixos-hardware",
         "nixpkgs": "nixpkgs",
+        "nixpkgs-ly": "nixpkgs-ly",
         "nixpkgs-stremio": "nixpkgs-stremio",
         "nixpkgs-unfree": "nixpkgs-unfree",
         "noctalia": "noctalia",
         "obs-tt": "obs-tt",
         "parts": "parts",
         "rikka": "rikka",
+        "serpantinum": "serpantinum",
         "sonora": "sonora",
         "wrappers": "wrappers"
       }
@@ -375,6 +395,58 @@
       "original": {
         "owner": "oxalica",
         "repo": "rust-overlay",
+        "type": "github"
+      }
+    },
+    "serpantinum": {
+      "inputs": {
+        "nixpkgs": "nixpkgs_3",
+        "serpantinum-wallpapers": "serpantinum-wallpapers",
+        "ski": "ski"
+      },
+      "locked": {
+        "lastModified": 1797343387,
+        "narHash": "sha256-GzuhDNjqhXGRie5iC04w7Vzwe21716uQx6l1t0fvZ7Q=",
+        "owner": "ilyamiro",
+        "repo": "serpantinum",
+        "rev": "ed6be0e13e76f00a711c8155841cdafc5c5be109",
+        "type": "github"
+      },
+      "original": {
+        "owner": "ilyamiro",
+        "repo": "serpantinum",
+        "type": "github"
+      }
+    },
+    "serpantinum-wallpapers": {
+      "flake": false,
+      "locked": {
+        "lastModified": 1796330207,
+        "narHash": "sha256-K8GhgY+FXeWu//V1ggIl/3fTAG5usOe9lNwRQ8q6CBc=",
+        "owner": "ilyamiro",
+        "repo": "shell-wallpapers",
+        "rev": "6c9517d02470623fa98c742bfd9d3a305a24ecc1",
+        "type": "github"
+      },
+      "original": {
+        "owner": "ilyamiro",
+        "repo": "shell-wallpapers",
+        "type": "github"
+      }
+    },
+    "ski": {
+      "flake": false,
+      "locked": {
+        "lastModified": 1796586337,
+        "narHash": "sha256-CT5z6MeVijeG4YGtjbh/ncSllmFGsr7tyfc+rKlByvg=",
+        "owner": "ilyamiro",
+        "repo": "Ski",
+        "rev": "a8850097476bc3ccd6c93c734788a27809f283d0",
+        "type": "github"
+      },
+      "original": {
+        "owner": "ilyamiro",
+        "repo": "Ski",
         "type": "github"
       }
     },

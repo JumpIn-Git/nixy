@@ -10,9 +10,15 @@
       imports = [
         inputs.nixos-hardware.nixosModules.lenovo-thinkpad-t14-amd-gen1
         inputs.self.wrappers.niri.install
-        inputs.rikka.nixosModules.default
+        inputs.serpantinum.nixosModules.default
         ../_hw.nix
       ];
+      programs.serpantinum.enable = true;
+      programs.ski = {
+        defaultFileManager = false;
+        filePicker = false;
+      };
+      services.power-profiles-daemon.enable = false;
       hardware.graphics.extraPackages = with pkgs; [
         mesa
         libva
