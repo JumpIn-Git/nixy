@@ -10,12 +10,11 @@
     extra-experimental-features = ["nix-command" "flakes" "pipe-operators"];
   };
   inputs = {
-    # nixpkgs.url = "https://channels.nixos.org/nixos-unstable/nixexprs.tar.zst";
+    nixpkgs.url = "https://channels.nixos.org/nixos-unstable/nixexprs.tar.zst";
     nixpkgs-unfree = {
       url = "github:numtide/nixpkgs-unfree";
       inputs.nixpkgs.follows = "nixpkgs";
     };
-    nixpkgs.url = "github:nixos/nixpkgs/5ef3d73";
     noctalia.url = "github:nixos/nixpkgs/8edc0c72e3a38faf5434e40d1f19431125fe4b30";
     nixpkgs-stremio.url = "github:nixos/nixpkgs/66d9241e3dc2296726dc522e62dbfe89c7b449f3"; # legacy stremio in cachix, use at your own risk
 
@@ -37,10 +36,7 @@
       inputs.nixpkgs.follows = "nixpkgs";
     };
 
-    obs-tt = {
-      url = "github:jumpin-git/obs-multi-rtmp";
-      inputs.nixpkgs.follows = "nixpkgs";
-    };
+    obs-tt.url = "github:jumpin-git/obs-multi-rtmp";
     sonora.url = "github:sonorahq/sonora/stable";
     rikka.url = "github:project-rikka/rikka";
     helium = {

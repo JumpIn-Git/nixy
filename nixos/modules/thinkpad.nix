@@ -1,7 +1,6 @@
 {
   flake.nixosModules.thinkpad = {
     inputs,
-    inputs',
     pkgs,
     self',
     lib,
