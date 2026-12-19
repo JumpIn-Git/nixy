@@ -19,8 +19,8 @@
         trusted-public-keys = cfg.extra-trusted-public-keys;
       };
     };
-    programs.git.enable = true;
     programs = {
+      git.enable = true;
       nix-ld = {
         enable = true;
         libraries = [

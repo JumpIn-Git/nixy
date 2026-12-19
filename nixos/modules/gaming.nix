@@ -24,6 +24,7 @@
         ];
       })
       samrewritten
+      scanmem
     ];
   };
 }

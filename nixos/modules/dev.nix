@@ -17,6 +17,7 @@
       cachix
       ventoy-full-gtk
       qwen-code
+      rom
 
       nixd
       alejandra

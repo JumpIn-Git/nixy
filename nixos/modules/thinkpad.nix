@@ -11,6 +11,7 @@
       inputs.self.wrappers.niri.install
       ../_hw.nix
     ];
+    services.flatpak.enable = true;
     hardware.graphics.extraPackages = with pkgs; [
       mesa
       libva
@@ -65,10 +66,7 @@
       powerOnBoot = true;
       settings.General.Experimental = true;
     };
-    environment.systemPackages = with pkgs; [
-      blueman
-      overskride
-    ];
+    environment.systemPackages = [pkgs.overskride];
 
     boot.loader = {
       efi = {
