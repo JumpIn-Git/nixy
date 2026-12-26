@@ -13,8 +13,7 @@
     };
     config.package = inputs.noctalia.legacyPackages.${pkgs.stdenv.hostPlatform.system}.noctalia-shell;
     config.runtimePkgs = with pkgs; [
-      mission-center
-      gpu-screen-recorder
+      # mission-center
       sqlite
     ];
     config.env.NOCTALIA_CONFIG_DIR = config.configPath;

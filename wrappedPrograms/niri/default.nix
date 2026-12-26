@@ -34,7 +34,7 @@
         workspace-auto-back-and-forth = null;
         focus-follows-mouse = null;
         touchpad = {
-          #tap = null;
+          tap = null;
           natural-scroll = null;
           scroll-method = "two-finger";
         };

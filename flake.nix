@@ -37,7 +37,6 @@
 
     obs-tt.url = "github:jumpin-git/obs-multi-rtmp";
     sonora.url = "github:sonorahq/sonora/stable";
-    rikka.url = "github:project-rikka/rikka";
     helium = {
       url = "github:greyxp1/helium-flake";
       inputs = {

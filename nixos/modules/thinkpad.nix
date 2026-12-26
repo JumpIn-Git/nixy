@@ -12,10 +12,6 @@
       ../_hw.nix
     ];
     services.flatpak.enable = true;
-    hardware.graphics.extraPackages = with pkgs; [
-      mesa
-      libva
-    ];
     hardware.facter.reportPath = ../facter.json;
     boot.kernelPackages = pkgs.linuxPackages_latest;
 

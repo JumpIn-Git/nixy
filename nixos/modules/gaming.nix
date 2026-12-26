@@ -25,6 +25,7 @@
       })
       samrewritten
       scanmem
+      mangohud
     ];
   };
 }
